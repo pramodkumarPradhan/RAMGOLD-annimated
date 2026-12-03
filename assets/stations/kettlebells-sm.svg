@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480" fill="none">
+  <defs>
+    <radialGradient id="shadowGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#171110" stop-opacity="0.34"/>
+      <stop offset="70%" stop-color="#171110" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#171110" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="steelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E6E8EC"/>
+      <stop offset="45%" stop-color="#9CA3AF"/>
+      <stop offset="100%" stop-color="#4B5563"/>
+    </linearGradient>
+    <linearGradient id="crimsonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B81D2B"/>
+      <stop offset="55%" stop-color="#8B111C"/>
+      <stop offset="100%" stop-color="#560910"/>
+    </linearGradient>
+    <linearGradient id="yellowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE169"/>
+      <stop offset="55%" stop-color="#F5C518"/>
+      <stop offset="100%" stop-color="#C99700"/>
+    </linearGradient>
+    <linearGradient id="charcoalGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#352D2B"/>
+      <stop offset="60%" stop-color="#171110"/>
+      <stop offset="100%" stop-color="#0A0707"/>
+    </linearGradient>
+    <linearGradient id="iceGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D7F7FF"/>
+      <stop offset="50%" stop-color="#5CD6FF"/>
+      <stop offset="100%" stop-color="#0E7490"/>
+    </linearGradient>
+    <linearGradient id="woodGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7BA8A"/>
+      <stop offset="55%" stop-color="#C58B52"/>
+      <stop offset="100%" stop-color="#875425"/>
+    </linearGradient>
+  </defs>
+  
+    <circle cx="176" cy="272" r="95" fill="url(#shadowGrad)" />
+    <circle cx="310" cy="212" r="82" fill="url(#shadowGrad)" />
+    <!-- Yellow 16kg Kettlebell -->
+    <g transform="translate(245, 115)">
+      <path d="M26 52 C26 14, 102 14, 102 52" stroke="url(#steelGrad)" stroke-width="16" stroke-linecap="round"/>
+      <circle cx="64" cy="108" r="56" fill="url(#yellowGrad)" stroke="#171110" stroke-width="4"/>
+      <circle cx="64" cy="108" r="32" fill="#171110" opacity="0.12"/>
+      
+    </g>
+    <!-- Crimson 32kg Kettlebell -->
+    <g transform="translate(94, 174)">
+      <path d="M28 60 C28 12, 128 12, 128 60" stroke="url(#steelGrad)" stroke-width="20" stroke-linecap="round"/>
+      <circle cx="78" cy="126" r="68" fill="url(#crimsonGrad)" stroke="#171110" stroke-width="4.5"/>
+      <circle cx="78" cy="126" r="44" stroke="#F5C518" stroke-width="3" stroke-dasharray="8 6"/>
+      
+    </g>
+  
+</svg>

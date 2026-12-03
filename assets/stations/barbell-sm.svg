@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480" fill="none">
+  <defs>
+    <radialGradient id="shadowGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#171110" stop-opacity="0.34"/>
+      <stop offset="70%" stop-color="#171110" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#171110" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="steelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E6E8EC"/>
+      <stop offset="45%" stop-color="#9CA3AF"/>
+      <stop offset="100%" stop-color="#4B5563"/>
+    </linearGradient>
+    <linearGradient id="crimsonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B81D2B"/>
+      <stop offset="55%" stop-color="#8B111C"/>
+      <stop offset="100%" stop-color="#560910"/>
+    </linearGradient>
+    <linearGradient id="yellowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE169"/>
+      <stop offset="55%" stop-color="#F5C518"/>
+      <stop offset="100%" stop-color="#C99700"/>
+    </linearGradient>
+    <linearGradient id="charcoalGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#352D2B"/>
+      <stop offset="60%" stop-color="#171110"/>
+      <stop offset="100%" stop-color="#0A0707"/>
+    </linearGradient>
+    <linearGradient id="iceGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D7F7FF"/>
+      <stop offset="50%" stop-color="#5CD6FF"/>
+      <stop offset="100%" stop-color="#0E7490"/>
+    </linearGradient>
+    <linearGradient id="woodGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7BA8A"/>
+      <stop offset="55%" stop-color="#C58B52"/>
+      <stop offset="100%" stop-color="#875425"/>
+    </linearGradient>
+  </defs>
+  
+    <ellipse cx="240" cy="252" rx="196" ry="72" fill="url(#shadowGrad)" />
+    <g transform="rotate(-18 240 240)">
+      <!-- Bar shaft -->
+      <rect x="44" y="230" width="392" height="20" rx="10" fill="url(#steelGrad)" stroke="#171110" stroke-width="3"/>
+      
+      <!-- Left plates -->
+      <rect x="78" y="136" width="22" height="208" rx="6" fill="url(#crimsonGrad)" stroke="#171110" stroke-width="3"/>
+      <rect x="102" y="152" width="18" height="176" rx="5" fill="url(#yellowGrad)" stroke="#171110" stroke-width="3"/>
+      <rect x="122" y="174" width="14" height="132" rx="4" fill="url(#charcoalGrad)" stroke="#171110" stroke-width="3"/>
+      <rect x="64" y="216" width="14" height="48" rx="4" fill="url(#steelGrad)" stroke="#171110" stroke-width="2.5"/>
+      <!-- Right plates -->
+      <rect x="380" y="136" width="22" height="208" rx="6" fill="url(#crimsonGrad)" stroke="#171110" stroke-width="3"/>
+      <rect x="360" y="152" width="18" height="176" rx="5" fill="url(#yellowGrad)" stroke="#171110" stroke-width="3"/>
+      <rect x="344" y="174" width="14" height="132" rx="4" fill="url(#charcoalGrad)" stroke="#171110" stroke-width="3"/>
+      <rect x="402" y="216" width="14" height="48" rx="4" fill="url(#steelGrad)" stroke="#171110" stroke-width="2.5"/>
+      
+    </g>
+  
+</svg>

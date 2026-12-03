@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480" fill="none">
+  <defs>
+    <radialGradient id="shadowGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#171110" stop-opacity="0.34"/>
+      <stop offset="70%" stop-color="#171110" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#171110" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="steelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E6E8EC"/>
+      <stop offset="45%" stop-color="#9CA3AF"/>
+      <stop offset="100%" stop-color="#4B5563"/>
+    </linearGradient>
+    <linearGradient id="crimsonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B81D2B"/>
+      <stop offset="55%" stop-color="#8B111C"/>
+      <stop offset="100%" stop-color="#560910"/>
+    </linearGradient>
+    <linearGradient id="yellowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE169"/>
+      <stop offset="55%" stop-color="#F5C518"/>
+      <stop offset="100%" stop-color="#C99700"/>
+    </linearGradient>
+    <linearGradient id="charcoalGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#352D2B"/>
+      <stop offset="60%" stop-color="#171110"/>
+      <stop offset="100%" stop-color="#0A0707"/>
+    </linearGradient>
+    <linearGradient id="iceGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D7F7FF"/>
+      <stop offset="50%" stop-color="#5CD6FF"/>
+      <stop offset="100%" stop-color="#0E7490"/>
+    </linearGradient>
+    <linearGradient id="woodGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7BA8A"/>
+      <stop offset="55%" stop-color="#C58B52"/>
+      <stop offset="100%" stop-color="#875425"/>
+    </linearGradient>
+  </defs>
+  
+    <ellipse cx="240" cy="248" rx="185" ry="95" fill="url(#shadowGrad)" />
+    <g transform="rotate(-28 240 240)">
+      <!-- Monorail -->
+      <rect x="64" y="226" width="330" height="28" rx="8" fill="url(#steelGrad)" stroke="#171110" stroke-width="3"/>
+      <rect x="70" y="235" width="318" height="10" fill="#171110" opacity="0.25"/>
+      <!-- Flywheel housing -->
+      <circle cx="348" cy="240" r="68" fill="url(#charcoalGrad)" stroke="#171110" stroke-width="4"/>
+      <circle cx="348" cy="240" r="50" fill="url(#crimsonGrad)" stroke="#F5C518" stroke-width="3"/>
+      <circle cx="348" cy="240" r="18" fill="#171110"/>
+      
+        <path d="M348 190 L348 290 M298 240 L398 240" stroke="#F5C518" stroke-width="2" opacity="0.7"/>
+        <rect x="275" y="205" width="34" height="70" rx="6" fill="url(#yellowGrad)" stroke="#171110" stroke-width="3"/>
+      
+      <!-- Sliding seat -->
+      <rect x="148" y="208" width="58" height="64" rx="14" fill="url(#crimsonGrad)" stroke="#171110" stroke-width="3.5"/>
+      <!-- Handlebar -->
+      <rect x="242" y="182" width="16" height="116" rx="8" fill="url(#yellowGrad)" stroke="#171110" stroke-width="3"/>
+      <!-- Rear stabilizer -->
+      <rect x="52" y="196" width="20" height="88" rx="8" fill="url(#charcoalGrad)" stroke="#171110" stroke-width="3"/>
+    </g>
+  
+</svg>

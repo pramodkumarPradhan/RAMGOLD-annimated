@@ -1,0 +1,10 @@
+{
+  "name": "iron-tide-club",
+  "version": "1.0.0",
+  "private": true,
+  "description": "IRON TIDE — Coastal Strength & Recovery Club (10-Section Static Site)",
+  "scripts": {
+    "start": "node scripts/dev-server.js",
+    "dev": "node scripts/dev-server.js"
+  }
+}
