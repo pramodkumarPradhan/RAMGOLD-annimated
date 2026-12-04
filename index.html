@@ -26,9 +26,17 @@
     </header>
 
     <main id="top">
-      <!-- 0. PHIVE-STYLE SPLIT-CURTAIN OPENING HERO ("TRAIN EVERY DAY") -->
+      <!-- 0. PHIVE-STYLE AUTO-OPENING SPLIT-CURTAIN HERO ("TRAIN EVERY DAY") -->
       <section class="curtain-hero-section" id="sec-curtain-hero">
         <div class="curtain-sticky-viewport">
+          <!-- Full-Screen Athlete Backdrop Behind Curtains -->
+          <img
+            src="assets/models/hero-athlete.jpg"
+            alt="Ramgold Gym Athlete"
+            class="curtain-backdrop-photo"
+          />
+          <div class="curtain-backdrop-tint"></div>
+
           <!-- Running Gym Video Revealed Between Split Curtains -->
           <div class="curtain-video-band">
             <video
@@ -49,25 +57,31 @@
             </div>
           </div>
 
-          <!-- Top & Bottom Split Curtains with Giant "TRAIN EVERY DAY" Letters -->
+          <!-- Top & Bottom Split Curtains (Big bands, L->R moving text, auto-open + 15s squeeze) -->
           <div class="curtain-half curtain-top" id="curtainTop">
-            <div class="curtain-corner-loc">
-              <span>GOPALGOAN</span>
-              <span>BALASORE</span>
-              <span>ODISHA</span>
-            </div>
             <div class="curtain-band curtain-band-top">
-              <span class="curtain-giant-text">TRAIN EVERY DAY</span>
+              <div class="curtain-corner-loc">
+                <span>GOPALGOAN</span>
+                <span>BALASORE</span>
+                <span>ODISHA</span>
+              </div>
+              <div class="curtain-ticker" aria-hidden="true">
+                <span>TRAIN EVERY DAY &nbsp;✦&nbsp; RAMGOLD GYM &nbsp;✦&nbsp;</span>
+                <span>TRAIN EVERY DAY &nbsp;✦&nbsp; RAMGOLD GYM &nbsp;✦&nbsp;</span>
+                <span>TRAIN EVERY DAY &nbsp;✦&nbsp; RAMGOLD GYM &nbsp;✦&nbsp;</span>
+                <span>TRAIN EVERY DAY &nbsp;✦&nbsp; RAMGOLD GYM &nbsp;✦&nbsp;</span>
+              </div>
             </div>
           </div>
 
           <div class="curtain-half curtain-bottom" id="curtainBottom">
             <div class="curtain-band curtain-band-bottom">
-              <span class="curtain-giant-text">TRAIN EVERY DAY</span>
-            </div>
-            <div class="curtain-scroll-hint" id="curtainScrollHint">
-              <span></span>
-              <span></span>
+              <div class="curtain-ticker" aria-hidden="true">
+                <span>TRAIN EVERY DAY &nbsp;✦&nbsp; RAMGOLD GYM &nbsp;✦&nbsp;</span>
+                <span>TRAIN EVERY DAY &nbsp;✦&nbsp; RAMGOLD GYM &nbsp;✦&nbsp;</span>
+                <span>TRAIN EVERY DAY &nbsp;✦&nbsp; RAMGOLD GYM &nbsp;✦&nbsp;</span>
+                <span>TRAIN EVERY DAY &nbsp;✦&nbsp; RAMGOLD GYM &nbsp;✦&nbsp;</span>
+              </div>
             </div>
           </div>
         </div>
@@ -186,7 +200,7 @@
                     </text>
                   </mask>
                 </defs>
-                <rect width="1200" height="680" fill="#ffe094" mask="url(#strongCutoutMask)" />
+                <rect width="1200" height="680" fill="#ffffff" mask="url(#strongCutoutMask)" />
               </svg>
               <span class="zoom-get-brush" id="zoomGetBrush">GET</span>
             </div>
@@ -397,38 +411,48 @@
         </div>
 
         <div class="container social-bubbles-row" id="socialBubblesRow">
-          <button type="button" class="social-bubble b-odd" data-open-visit>
+          <a
+            href="https://www.instagram.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-bubble b-odd"
+            aria-label="Follow Ramgold Gym on Instagram"
+          >
             <img class="bubble-img-base" src="assets/models/model-2.jpg" alt="Instagram Ramgold Gym" />
             <img class="bubble-img-alt" src="assets/stations/kettlebells-lg.jpg" alt="Instagram Ramgold Gym Alternate" />
             <span class="bubble-label">IG</span>
             <svg class="bubble-brush-x" viewBox="0 0 120 120" aria-hidden="true">
-              <path d="M18 98 L98 16 M22 24 L94 94" stroke="#ffb800" stroke-width="14" stroke-linecap="round" />
+              <path d="M18 98 L98 16 M22 24 L94 94" stroke="#ffd24d" stroke-width="14" stroke-linecap="round" />
             </svg>
-          </button>
-          <button type="button" class="social-bubble b-even" data-open-visit>
+          </a>
+          <a
+            href="https://www.facebook.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-bubble b-even"
+            aria-label="Follow Ramgold Gym on Facebook"
+          >
             <img class="bubble-img-base" src="assets/models/model-1.jpg" alt="Facebook Ramgold Gym" />
             <img class="bubble-img-alt" src="assets/stations/barbell-lg.jpg" alt="Facebook Ramgold Gym Alternate" />
             <span class="bubble-label">FB</span>
             <svg class="bubble-brush-x" viewBox="0 0 120 120" aria-hidden="true">
-              <path d="M18 98 L98 16 M22 24 L94 94" stroke="#ffb800" stroke-width="14" stroke-linecap="round" />
+              <path d="M18 98 L98 16 M22 24 L94 94" stroke="#ffd24d" stroke-width="14" stroke-linecap="round" />
             </svg>
-          </button>
-          <button type="button" class="social-bubble b-odd is-selected" data-open-visit>
+          </a>
+          <a
+            href="https://www.youtube.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-bubble b-odd is-selected"
+            aria-label="Watch Ramgold Gym on YouTube"
+          >
             <img class="bubble-img-base" src="assets/models/hero-athlete.jpg" alt="YouTube Ramgold Gym" />
             <img class="bubble-img-alt" src="assets/stations/sled-lg.jpg" alt="YouTube Ramgold Gym Alternate" />
             <span class="bubble-label">YT</span>
             <svg class="bubble-brush-x" viewBox="0 0 120 120" aria-hidden="true">
-              <path d="M18 98 L98 16 M22 24 L94 94" stroke="#ffb800" stroke-width="14" stroke-linecap="round" />
+              <path d="M18 98 L98 16 M22 24 L94 94" stroke="#ffd24d" stroke-width="14" stroke-linecap="round" />
             </svg>
-          </button>
-          <button type="button" class="social-bubble b-even" data-open-visit>
-            <img class="bubble-img-base" src="assets/models/model-3.jpg" alt="Shorts Ramgold Gym" />
-            <img class="bubble-img-alt" src="assets/stations/rings-lg.jpg" alt="Shorts Ramgold Gym Alternate" />
-            <span class="bubble-label">TK</span>
-            <svg class="bubble-brush-x" viewBox="0 0 120 120" aria-hidden="true">
-              <path d="M18 98 L98 16 M22 24 L94 94" stroke="#ffb800" stroke-width="14" stroke-linecap="round" />
-            </svg>
-          </button>
+          </a>
         </div>
 
         <div class="container social-bubbles-caption">

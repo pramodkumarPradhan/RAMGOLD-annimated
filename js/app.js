@@ -165,32 +165,25 @@
     }
   }
 
-  /* 1A. PHIVE-STYLE SPLIT-CURTAIN OPENING HERO */
+  /* 1A. PHIVE-STYLE AUTO-OPENING SPLIT-CURTAIN HERO + 8S AUTO-SQUEEZE */
   function initCurtainHero() {
     const section = document.getElementById('sec-curtain-hero');
-    const topHalf = document.getElementById('curtainTop');
-    const bottomHalf = document.getElementById('curtainBottom');
-    const copy = document.getElementById('curtainCenterCopy');
-    if (!section || !topHalf || !bottomHalf) return;
+    if (!section) return;
 
-    function updateCurtain() {
-      const rect = section.getBoundingClientRect();
-      const scrollable = Math.max(1, section.offsetHeight - window.innerHeight);
-      const raw = Math.max(0, Math.min(1, -rect.top / scrollable));
-      const p = 1 - Math.pow(1 - raw, 2);
+    function runCycle() {
+      // Wait 1.1s on closed split banner, then auto-open
+      setTimeout(() => {
+        section.classList.add('is-opened');
 
-      const shiftVh = p * 26;
-      topHalf.style.transform = `translate3d(0, ${-shiftVh.toFixed(2)}vh, 0)`;
-      bottomHalf.style.transform = `translate3d(0, ${shiftVh.toFixed(2)}vh, 0)`;
-
-      if (copy) {
-        copy.style.opacity = raw > 0.2 ? String(Math.min(1, (raw - 0.2) * 2.2)) : '0';
-        copy.style.transform = `scale(${(0.94 + p * 0.06).toFixed(3)})`;
-      }
+        // After 8 seconds open, auto-squeeze shut, then reopen cleanly
+        setTimeout(() => {
+          section.classList.remove('is-opened');
+          setTimeout(runCycle, 2200);
+        }, 8000);
+      }, 1100);
     }
 
-    window.addEventListener('scroll', updateCurtain, { passive: true });
-    updateCurtain();
+    requestAnimationFrame(runCycle);
   }
 
   /* 1B. PHIVE SCROLL-OUTWARD COLLAGE + ROLLING 25KG PLATE + BOTTOM BAR */
